@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>V4Z RASHD APK STORE — Download • Install • Enjoy</title>
+<meta name="description" content="V4Z RASHD APK STORE — a premium cyberpunk Android app store. Real versions, real file sizes, direct APK downloads." />
+<meta name="theme-color" content="#050507" />
+<meta property="og:title" content="V4Z RASHD APK STORE" />
+<meta property="og:description" content="Download • Install • Enjoy — real Android app data, direct APK downloads." />
+<meta property="og:type" content="website" />
+<link rel="icon" href="assets/avatar.png" type="image/png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Chakra+Petch:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="V4Z RASHD APK STORE home">
+      <img class="brand-avatar" src="assets/avatar.png" alt="RASHD" width="40" height="40" />
+      <span class="brand-text">
+        <span class="brand-name">V4Z <b>RASHD</b></span>
+        <span class="brand-sub">APK Store</span>
+      </span>
+    </a>
+
+    <nav class="nav" id="mainNav">
+      <a href="index.html" class="active">Home</a>
+      <a href="#apps">Apps</a>
+      <a href="#categories">Categories</a>
+      <a href="#premium">Premium</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <div class="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input type="search" id="searchInput" placeholder="Search apps…" aria-label="Search apps" autocomplete="off" />
+      </div>
+      <button class="btn btn-ghost btn-sm btn-login" data-open-modal="loginModal">Login</button>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ================= MOBILE DRAWER ================= -->
+<div class="drawer" id="drawer">
+  <a href="index.html"><img src="assets/avatar.png" alt="" /> Home</a>
+  <a href="#apps"><img src="assets/avatar.png" alt="" /> Apps</a>
+  <a href="#categories"><img src="assets/avatar.png" alt="" /> Categories</a>
+  <a href="#premium"><img src="assets/avatar.png" alt="" /> Premium</a>
+  <a href="#about"><img src="assets/avatar.png" alt="" /> About</a>
+  <a href="#contact"><img src="assets/avatar.png" alt="" /> Contact</a>
+  <button class="btn btn-red btn-block" style="margin-top:16px" data-open-modal="loginModal">Login</button>
+</div>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="hero-veil"></div>
+  <div class="hero-scan"></div>
+
+  <div class="wrap">
+    <div class="hero-inner">
+      <span class="eyebrow"><i></i> Rashd Cyber Hub</span>
+
+      <h1>
+        <span class="l1">V4Z</span>
+        <span class="l2">Rashd</span>
+        <span class="l3">APK Store</span>
+      </h1>
+
+      <p class="tagline">Download <span>•</span> Install <span>•</span> Enjoy</p>
+
+      <div class="hero-cta">
+        <a class="btn btn-red" href="#apps">
+          Explore Apps
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="#categories">Browse Categories</a>
+      </div>
+
+      <div class="hero-meta">
+        <div><strong id="heroApps">—</strong><span>Total Apps</span></div>
+        <div><strong id="heroCats">—</strong><span>Categories</span></div>
+        <div><strong id="heroSize">—</strong><span>Catalogue Size</span></div>
+        <div><strong>100%</strong><span>Real Data</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CATEGORIES ================= -->
+<section class="section" id="categories">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2 class="section-title">Browse <em>Categories</em></h2>
+        <p class="section-sub">Pick a category — the grid below filters instantly.</p>
+      </div>
+      <span class="badge-live"><i></i> Live catalogue</span>
+    </div>
+
+    <div class="chips" id="chips" role="tablist" aria-label="App categories"></div>
+  </div>
+</section>
+
+<!-- ================= APPS + SIDEBAR ================= -->
+<section class="section" id="apps" style="padding-top:10px">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2 class="section-title">Free <em>Apps</em></h2>
+        <p class="section-sub" id="resultLine">Every version and file size below comes from the official release.</p>
+      </div>
+    </div>
+
+    <div class="store-grid">
+      <div class="cards" id="cards" role="list"></div>
+
+      <aside class="sidebar">
+        <div class="panel">
+          <h3>Store Stats</h3>
+
+          <div class="stat">
+            <span class="stat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span>
+            <span class="stat-txt"><strong id="statApps">—</strong><span>Total Apps</span></span>
+          </div>
+
+          <div class="stat">
+            <span class="stat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 21h16"/></svg></span>
+            <span class="stat-txt"><strong id="statDl">—</strong><span>Release Downloads</span></span>
+          </div>
+
+          <div class="stat">
+            <span class="stat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H4z"/><path d="M8 20h8"/><path d="M12 16v4"/></svg></span>
+            <span class="stat-txt"><strong id="statShots">—</strong><span>Real Screenshots</span></span>
+          </div>
+
+          <div class="stat">
+            <span class="stat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 4v5c0 4.5-3 8-7 9-4-1-7-4.5-7-9V7z"/><path d="M9 12l2 2 4-4"/></svg></span>
+            <span class="stat-txt"><strong id="statSrc">—</strong><span>Verified Sources</span></span>
+          </div>
+        </div>
+
+        <div class="panel promo" id="premium">
+          <h3>Premium</h3>
+          <p>Crown the apps our editors rate highest — every figure still comes straight from the official release. No invented ratings, no fake install counters.</p>
+          <button class="btn btn-red btn-block btn-sm" id="showPremium">Show Premium Picks</button>
+        </div>
+
+        <div class="panel">
+          <h3>Data Integrity</h3>
+          <p style="margin:0;font-size:0.83rem;color:var(--muted)">
+            Versions and file sizes are read from the <b style="color:var(--red-bright)">F-Droid repository API</b>
+            and the <b style="color:var(--red-bright)">GitHub Releases API</b>, then re-checked against the real
+            package bytes. Screenshots are the official listing images.
+          </p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2 class="section-title">About <em>The Hub</em></h2>
+        <p class="section-sub">What V4Z RASHD APK STORE is built on.</p>
+      </div>
+    </div>
+
+    <div class="two-col">
+      <div class="panel">
+        <h3>Why This Store</h3>
+        <div class="feature">
+          <span class="feature-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 4v5c0 4.5-3 8-7 9-4-1-7-4.5-7-9V7z"/><path d="M9 12l2 2 4-4"/></svg></span>
+          <div><h4>Verified packages</h4><p>Every APK link points at the project's own repository or release page — never a re-hosted mirror.</p></div>
+        </div>
+        <div class="feature">
+          <span class="feature-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span>
+          <div><h4>Honest numbers</h4><p>Version, size, developer and update date are pulled from the source. Nothing on this page is made up.</p></div>
+        </div>
+        <div class="feature">
+          <span class="feature-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></span>
+          <div><h4>Zero bloat</h4><p>A single static site — no trackers, no pop-ups, no account required to download.</p></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>How Data Is Sourced</h3>
+        <div class="feature">
+          <span class="feature-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6"/><path d="M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></span>
+          <div><h4>F-Droid API</h4><p>Version name and version code come from the repository index; file size is the real Content-Length of the package.</p></div>
+        </div>
+        <div class="feature">
+          <span class="feature-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.4-3.4-1.4-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.6 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.3.2 2.3.1 2.6.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg></span>
+          <div><h4>GitHub Releases API</h4><p>Tag, asset size and the public download counter are read straight from each project's release page.</p></div>
+        </div>
+        <div class="feature">
+          <span class="feature-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8"/></svg></span>
+          <div><h4>Official screenshots</h4><p>Gallery images are the ones published on the F-Droid listing or in the project's own fastlane metadata.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="section" id="contact">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2 class="section-title">Contact <em>Us</em></h2>
+        <p class="section-sub">Request an app, report a dead link, or just say hi.</p>
+      </div>
+    </div>
+
+    <div class="two-col">
+      <div class="panel">
+        <h3>Send A Message</h3>
+        <form class="form" id="contactForm" novalidate>
+          <div class="field">
+            <label for="cName">Your name</label>
+            <input id="cName" name="name" type="text" placeholder="RASHD" required />
+          </div>
+          <div class="field">
+            <label for="cMail">Email</label>
+            <input id="cMail" name="email" type="email" placeholder="you@example.com" required />
+          </div>
+          <div class="field">
+            <label for="cMsg">Message</label>
+            <textarea id="cMsg" name="message" rows="4" placeholder="Which app should we add next?" required></textarea>
+          </div>
+          <button class="btn btn-red btn-block" type="submit">Send Message</button>
+          <p class="form-note" id="contactNote">This demo form validates in the browser — no data leaves your device.</p>
+        </form>
+      </div>
+
+      <div class="panel">
+        <h3>Direct Channels</h3>
+        <div class="feature">
+          <span class="feature-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+          <div><h4>Email</h4><p>store@v4zrashd.example</p></div>
+        </div>
+        <div class="feature">
+          <span class="feature-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.4-3.4-1.4-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.6 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.3.2 2.3.1 2.6.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg></span>
+          <div><h4>GitHub</h4><p><a href="https://github.com/v4zrashd" target="_blank" rel="noopener" style="color:var(--red-bright)">github.com/v4zrashd</a></p></div>
+        </div>
+        <div class="feature">
+          <span class="feature-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+          <div><h4>Response time</h4><p>Usually within 24 hours, cyber hours included.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="assets/avatar.png" alt="RASHD" />
+          <b>V4Z RASHD</b>
+        </div>
+        <p>A premium black-and-neon Android app hub. Real versions, real file sizes, direct links to the official package.</p>
+        <p style="color:var(--red-bright);letter-spacing:.2em;text-transform:uppercase;font-size:.72rem">Download • Install • Enjoy</p>
+      </div>
+
+      <div>
+        <h5>Store</h5>
+        <ul>
+          <li><a href="#apps">All Apps</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#premium">Premium</a></li>
+          <li><a href="app.html?id=termux">App Detail</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5>Categories</h5>
+        <ul>
+          <li><a href="#apps" data-cat="games">Games</a></li>
+          <li><a href="#apps" data-cat="tools">Tools</a></li>
+          <li><a href="#apps" data-cat="security">Security</a></li>
+          <li><a href="#apps" data-cat="photography">Photography</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5>Info</h5>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="https://github.com/v4zrashd" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="#" data-open-modal="loginModal">Login</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> <b>V4Z RASHD APK STORE</b> — Rashd Cyber Hub</span>
+      <span>All app names, logos and screenshots belong to their respective developers.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= MOBILE BOTTOM NAV ================= -->
+<nav class="botnav" aria-label="Mobile navigation">
+  <div class="botnav-inner">
+    <a href="index.html" class="active">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>
+      Home
+    </a>
+    <a href="#apps">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+      Apps
+    </a>
+
+    <img class="bn-logo" src="assets/avatar.png" alt="RASHD" />
+
+    <a href="#categories">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h7v7H4zM13 6h7v4h-7zM13 13h7v5h-7zM4 16h7v2H4z"/></svg>
+      Categories
+    </a>
+    <button data-open-modal="loginModal">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg>
+      Login
+    </button>
+  </div>
+</nav>
+
+<!-- ================= LOGIN MODAL ================= -->
+<div class="modal" id="loginModal" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+  <div class="modal-box">
+    <button class="modal-close" data-close-modal aria-label="Close">✕</button>
+    <h3 id="loginTitle">Member Login</h3>
+    <p>Sign in to bookmark apps and sync your download queue across devices.</p>
+    <form class="form" id="loginForm" novalidate>
+      <div class="field">
+        <label for="lUser">Username or email</label>
+        <input id="lUser" type="text" placeholder="rashd" required />
+      </div>
+      <div class="field">
+        <label for="lPass">Password</label>
+        <input id="lPass" type="password" placeholder="••••••••" required />
+      </div>
+      <button class="btn btn-red btn-block" type="submit">Enter The Hub</button>
+      <p class="form-note" id="loginNote">Demo mode — no credentials are transmitted.</p>
+    </form>
+  </div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
